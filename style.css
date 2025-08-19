@@ -1,0 +1,18 @@
+body {
+  background: black;
+  color: white;
+  margin: 0px;
+  font-size: 4.5vw;
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+}
+
+#numberStack {
+  display: flex;
+}
+
+.text {
+  height: 5vw;
+  line-height: 5vw;
+  width: max-content;
+}
